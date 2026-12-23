@@ -15,15 +15,17 @@ Necesitás Windows 10 u 11.
 
 ## Tu clave de IA
 
-En el paso **"IA"** del recorrido elegís con qué piensa y pegás tu clave:
+En el paso **"IA"** del recorrido elegís con qué piensa y pegás tu clave. Lo más fácil es **Gemini, que es gratis para empezar**: el recorrido tiene un botón "Sacar mi clave" que te lleva a la página de Google.
 
-| IA | Dónde sacar la clave |
-|---|---|
-| Claude | [console.anthropic.com](https://console.anthropic.com), en **API Keys** |
-| ChatGPT | [platform.openai.com](https://platform.openai.com/api-keys), en **API keys** |
-| Gemini | [aistudio.google.com](https://aistudio.google.com/apikey), en **Get API key** |
+| IA | Dónde sacar la clave | Costo |
+|---|---|---|
+| Gemini | [aistudio.google.com](https://aistudio.google.com/apikey): entrás con tu cuenta de Google y tocás **Create API key** | Gratis para empezar |
+| Claude | [console.anthropic.com](https://console.anthropic.com/settings/keys), en **API Keys** | Por uso: hay que cargar saldo |
+| ChatGPT | [platform.openai.com](https://platform.openai.com/api-keys), en **API keys** | Por uso: hay que cargar saldo |
 
-Cada respuesta se cobra en tu cuenta de esa IA, por uso (no es una suscripción). "Probar" revisa que la clave ande sin gastar nada.
+Con la cuenta de siempre (la suscripción de Claude, ChatGPT o Gemini) no se puede iniciar sesión: esas empresas no dejan que otras apps la usen. Por eso se usa una clave. "Probar" revisa que ande sin gastar nada.
+
+Ojo: en el plan gratis de Gemini, Google puede usar lo que le mandás para mejorar sus productos. No le pases datos del trabajo ni nada privado.
 
 Después lo podés cambiar cuando quieras: clic derecho en el bichito, **"Configuración…"**.
 
