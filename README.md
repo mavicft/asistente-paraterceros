@@ -2,7 +2,7 @@
 
 # Asistente
 
-Un bichito de felpa que vive en tu escritorio de Windows. Lo tocás y se abre un globo de chat: le preguntás lo que quieras y te contesta una IA (Claude, ChatGPT o Gemini, con tu propia clave). También te anota recordatorios y te avisa a la hora, busca en internet, te explica o resume lo que copiaste o un archivo que le soltás encima, y te escucha si le hablás.
+Un bichito de felpa que vive en tu escritorio de Windows. Lo tocás y se abre un globo de chat: le preguntás lo que quieras y te contesta una IA (Claude, ChatGPT, Gemini o Copilot, con tu cuenta). También te anota recordatorios y te avisa a la hora, busca en internet, te explica o resume lo que copiaste o un archivo que le soltás encima, y te escucha si le hablás.
 
 Acá están solo los instaladores. El programa se actualiza solo: cuando sale una versión nueva, el bichito te avisa en el globo y la instala con un botón.
 
@@ -15,25 +15,24 @@ Acá están solo los instaladores. El programa se actualiza solo: cuando sale un
 
 Necesitás Windows 10 u 11.
 
-## Tu clave de IA
+## Con qué IA piensa
 
-En el paso **"IA"** del recorrido elegís con qué piensa y pegás tu clave. Lo más fácil es **Gemini, que es gratis para empezar**: el recorrido tiene un botón "Sacar mi clave" que te lleva a la página de Google.
+Es un proyecto personal: piensa con las cuentas de quien lo usa, sin claves de API. En el paso **"IA"** del recorrido elegís una y tocás **"Vincular"**: se abre una ventanita y entrás con tu cuenta en el navegador.
 
-| IA | Dónde sacar la clave | Costo |
-|---|---|---|
-| Gemini | [aistudio.google.com](https://aistudio.google.com/apikey): entrás con tu cuenta de Google y tocás **Create API key** | Gratis para empezar |
-| Claude | [console.anthropic.com](https://console.anthropic.com/settings/keys), en **API Keys** | Por uso: hay que cargar saldo |
-| ChatGPT | [platform.openai.com](https://platform.openai.com/api-keys), en **API keys** | Por uso: hay que cargar saldo |
+| IA | Qué necesita |
+|---|---|
+| Claude | Tu plan de Claude y la app de escritorio de Claude (con la pestaña Code abierta una vez) |
+| ChatGPT | Tu cuenta de ChatGPT y [Node.js](https://nodejs.org/); el bichito instala Codex, el programa de OpenAI |
+| Gemini | Tu cuenta de Google y [Node.js](https://nodejs.org/); el bichito instala Gemini CLI, el programa de Google |
+| Copilot | La licencia de Microsoft 365 Copilot del trabajo, y que sistemas apruebe la app |
 
-Con la cuenta de siempre (la suscripción de Claude, ChatGPT o Gemini) no se puede iniciar sesión: esas empresas no dejan que otras apps la usen. Por eso se usa una clave. "Probar" revisa que ande sin gastar nada.
-
-Ojo: en el plan gratis de Gemini, Google puede usar lo que le mandás para mejorar sus productos. No le pases datos del trabajo ni nada privado.
+Ojo: con una cuenta gratis de Google, Google puede usar lo que le mandás para mejorar sus productos. No le pases datos del trabajo ni nada privado.
 
 Después lo podés cambiar cuando quieras: clic derecho en el bichito, **"Configuración…"**.
 
 ## Tus datos
 
-- Tu clave queda guardada en el **Administrador de credenciales de Windows**, no en un archivo, y solo sale de tu compu para hablar con esa IA.
+- La sesión de cada cuenta queda en tu compu, en una carpeta propia del bichito, y no tiene acceso a tus archivos ni puede ejecutar nada.
 - Tus recordatorios y tu configuración quedan en tu compu, en la carpeta `.asistente` de tu usuario.
 - La charla no se guarda en disco: se olvida al otro día o con "Empezar de cero".
 - Lo que le decís por el micrófono se pasa a texto en tu compu: el audio no se guarda ni se manda a ningún lado.
