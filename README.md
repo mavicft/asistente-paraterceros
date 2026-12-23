@@ -1,3 +1,5 @@
+<img src="logo.png" alt="" width="96" align="right">
+
 # Asistente
 
 Un bichito de felpa que vive en tu escritorio de Windows. Lo tocás y se abre un globo de chat: le preguntás lo que quieras y te contesta una IA (Claude, ChatGPT o Gemini, con tu propia clave). También te anota recordatorios y te avisa a la hora, busca en internet, te explica o resume lo que copiaste o un archivo que le soltás encima, y te escucha si le hablás.
