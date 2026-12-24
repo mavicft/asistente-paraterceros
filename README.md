@@ -2,7 +2,7 @@
 
 # Asistente
 
-Un bichito de felpa que vive en tu escritorio de Windows. Lo tocás y se abre un globo de chat: le preguntás lo que quieras y te contesta una IA (Claude, ChatGPT, Gemini o Copilot, con tu cuenta). También te anota recordatorios y te avisa a la hora, busca en internet, te explica o resume lo que copiaste o un archivo que le soltás encima, y te escucha si le hablás.
+Bichi, un bichito de felpa que vive en tu escritorio de Windows. Lo tocás y se abre un globo de chat: le preguntás lo que quieras y te contesta una IA (Claude, ChatGPT, Gemini o Copilot, con tu cuenta). También te anota recordatorios y te avisa a la hora, busca en internet, te explica o resume lo que copiaste o un archivo que le soltás encima, y te escucha si le hablás.
 
 Acá están solo los instaladores. El programa se actualiza solo: cuando sale una versión nueva, el bichito te avisa en el globo y la instala con un botón.
 
@@ -36,7 +36,12 @@ Después lo podés cambiar cuando quieras: clic derecho en el bichito, **"Config
 - Tus recordatorios y tu configuración quedan en tu compu, en la carpeta `.asistente` de tu usuario.
 - La charla no se guarda en disco: se olvida al otro día o con "Empezar de cero".
 - Lo que le decís por el micrófono se pasa a texto en tu compu: el audio no se guarda ni se manda a ningún lado.
+- Si te contesta hablando con una voz «por internet» (Valentina o Mateo), lo que lee viaja a Microsoft para convertirse en voz. Con las «natural» o las de Windows no sale de tu compu.
 
 ## Para desinstalarlo
 
 Configuración de Windows → **Aplicaciones** → **Asistente** → **Desinstalar**.
+
+## Derechos
+
+Copyright (c) 2026 mavicft. **Todos los derechos reservados.** Podés instalarlo y usarlo en tu compu; no está permitido copiarlo, modificarlo, descompilarlo, redistribuirlo ni usar sus personajes o su diseño en otros productos. Las condiciones completas están en [LICENCIA](LICENCIA.md) y el instalador te las muestra antes de instalar.
