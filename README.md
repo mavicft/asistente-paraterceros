@@ -22,8 +22,8 @@ Es un proyecto personal: piensa con las cuentas de quien lo usa, sin claves de A
 | IA | Qué necesita |
 |---|---|
 | Claude | Tu plan de Claude y la app de escritorio de Claude (con la pestaña Code abierta una vez) |
-| ChatGPT | Tu cuenta de ChatGPT y [Node.js](https://nodejs.org/); el bichito instala Codex, el programa de OpenAI |
-| Gemini | Tu cuenta de Google y [Node.js](https://nodejs.org/); el bichito instala Gemini CLI, el programa de Google |
+| ChatGPT | Tu cuenta de ChatGPT; el bichito instala Codex, el programa de OpenAI (y Node.js, si tu compu no lo tiene) |
+| Gemini | Tu cuenta de Google; el bichito instala Gemini CLI, el programa de Google (y Node.js, si tu compu no lo tiene) |
 | Copilot | La licencia de Microsoft 365 Copilot del trabajo, y que sistemas apruebe la app |
 
 Ojo: con una cuenta gratis de Google, Google puede usar lo que le mandás para mejorar sus productos. No le pases datos del trabajo ni nada privado.
